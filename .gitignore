@@ -1,0 +1,12 @@
+*.log
+*.pt
+*.pth
+*.ckpt
+__pycache__/
+.DS_Store
+outputs/
+experiments/*/*/
+# large datasets (keep out of git; place locally to run)
+data_knowair/
+datagagnn/
+data/
